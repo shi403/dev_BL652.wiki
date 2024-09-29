@@ -35,6 +35,8 @@ at
 
 00
 ```
+![image](https://github.com/user-attachments/assets/c90c14c1-e2c3-400a-8ae8-b7d5d60b1713)
+
 * License code 確認コマンド
 ```
 ati 49406
@@ -42,7 +44,12 @@ ati 49406
 10    49406    XXXXXX
 00
 ```
+![image](https://github.com/user-attachments/assets/64436ce1-d73a-4683-813b-11f2fa2029d2)
+
 ## Firmware upgrade
+* ファームウェアバージョン確認
+![image](https://github.com/user-attachments/assets/6195de3b-ee4c-4a1f-8a76-96e17d8a5d16)
+
 (作成中・・・)
 
 
