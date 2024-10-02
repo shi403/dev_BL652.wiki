@@ -55,11 +55,11 @@ ati 49406
 * BL65xUartFwUpgrade.exe 実行
 BL652_SD_APP_magic.uwf 選択  
 
-![image](https://github.com/user-attachments/assets/96dac520-36cc-44b1-ac1c-328ae10ff053)  
-![image](https://github.com/user-attachments/assets/8e1f899c-da84-40c3-b75c-a7e5cf1b9418)  
-![image](https://github.com/user-attachments/assets/907c0cc8-c57d-475c-9830-586771639da5)  
-![image](https://github.com/user-attachments/assets/c060de2f-0d0d-471e-bef6-aea44e951c72)  
-![image](https://github.com/user-attachments/assets/7450c051-7bcd-41a2-b3a0-a1c3c5b9620b)  
+<img src="https://github.com/user-attachments/assets/96dac520-36cc-44b1-ac1c-328ae10ff053" width=400><br>
+<img src="https://github.com/user-attachments/assets/8e1f899c-da84-40c3-b75c-a7e5cf1b9418" width=400><br>  
+<img src="https://github.com/user-attachments/assets/907c0cc8-c57d-475c-9830-586771639da5" width=250>
+ → <img src="https://github.com/user-attachments/assets/c060de2f-0d0d-471e-bef6-aea44e951c72" width=250>
+ → <img src="https://github.com/user-attachments/assets/7450c051-7bcd-41a2-b3a0-a1c3c5b9620b" width=250>
 
 ![image](https://github.com/user-attachments/assets/d7d22531-9a1b-4568-9f90-693462dc6592)  
 
