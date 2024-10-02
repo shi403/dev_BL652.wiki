@@ -48,8 +48,18 @@ ati 49406
 
 ## Firmware upgrade
 * ファームウェアバージョン確認  
-![image](https://github.com/user-attachments/assets/6195de3b-ee4c-4a1f-8a76-96e17d8a5d16)
+![image](https://github.com/user-attachments/assets/9d344bd2-fc7d-495e-a8ba-5f82e1009f0b)
+
 
 (作成中・・・)
+* BL65xUartFwUpgrade.exe 実行
+BL652_SD_APP_magic.uwf 選択  
 
+![image](https://github.com/user-attachments/assets/96dac520-36cc-44b1-ac1c-328ae10ff053)  
+![image](https://github.com/user-attachments/assets/8e1f899c-da84-40c3-b75c-a7e5cf1b9418)  
+![image](https://github.com/user-attachments/assets/907c0cc8-c57d-475c-9830-586771639da5)  
+![image](https://github.com/user-attachments/assets/c060de2f-0d0d-471e-bef6-aea44e951c72)  
+![image](https://github.com/user-attachments/assets/7450c051-7bcd-41a2-b3a0-a1c3c5b9620b)  
+
+![image](https://github.com/user-attachments/assets/d7d22531-9a1b-4568-9f90-693462dc6592)  
 
